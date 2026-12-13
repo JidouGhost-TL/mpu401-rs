@@ -1,0 +1,22 @@
+[package]
+name = "mpu401"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["The pc98kit Authors"]
+description = "Pure Rust, zero-dependency, no_std model of the Roland MPU-401 / NEC MPU-PC98II MIDI interface controller (UART & Intelligent modes) with a zero-alloc MIDI byte-stream parser"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/JidouGhost-TL/mpu401-rs"
+homepage = "https://github.com/JidouGhost-TL/mpu401-rs"
+keywords = ["mpu401", "midi", "roland", "pc98", "emulator"]
+categories = ["multimedia::audio", "emulators", "no-std"]
+
+[dependencies]
+
+[features]
+default = ["std"]
+std = ["alloc"]
+alloc = []
+
+[dev-dependencies]
